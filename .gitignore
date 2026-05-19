@@ -1,0 +1,24 @@
+# Dataset
+data/
+subset.csv
+
+# Model files
+*.joblib
+*.pkl
+
+# Fine tuned model folders
+email_model_files/
+fine_tuned_email_model/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS files
+Thumbs.db
+.DS_Store-

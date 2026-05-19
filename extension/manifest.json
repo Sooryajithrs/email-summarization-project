@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+
+  "name": "Gmail AI Assistant",
+
+  "version": "2.1",
+
+  "description": "AI-powered Gmail productivity assistant with email summarization, task prioritization, deadline extraction and Google Calendar integration.",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://127.0.0.1:8001/*",
+    "https://calendar.google.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+
+      "js": [
+        "content.js"
+      ],
+
+      "css": [
+        "styles.css"
+      ],
+
+      "run_at": "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "*.png",
+        "*.jpg",
+        "*.jpeg",
+        "*.svg"
+      ],
+
+      "matches": [
+        "https://mail.google.com/*"
+      ]
+    }
+  ],
+
+  "action": {
+    "default_title": "Gmail AI Assistant"
+  }
+}
